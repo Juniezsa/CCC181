@@ -99,9 +99,9 @@ Everything you build this week is the base for the rest of the semester. In Week
 
 **Checkpoint 0**
 
-- [ ] The app runs with `flask --a` and shows your system's name, not ClinicQ.
-- [ ] `SERVICES` holds your real services, and tickets have a `status`.
-- [ ] You committed: `git commit -m "Set up <YourApp> from the Week 2 starter (#<issue>)"`
+- [x] The app runs with `flask --a` and shows your system's name, not ClinicQ.
+- [x] `SERVICES` holds your real services, and tickets have a `status`.
+- [x] You committed: `git commit -m "Set up <YourApp> from the Week 2 starter (#<issue>)"`
 
 ---
 
@@ -163,10 +163,10 @@ Rules for good personas:
 
 **Checkpoint 1**
 
-- [ ] `docs/week3/personas.md` has two complete personas: the person waiting and the staff member.
-- [ ] Each persona has a real quote, a scenario, a top-tasks table with requirement IDs, and at least three *"Because …, my interface must …"* statements.
-- [ ] No photo of a real person you interviewed is used.
-- [ ] Committed: `git commit -m "Add Week 3 personas (#<issue>)"`
+- [x] `docs/week3/personas.md` has two complete personas: the person waiting and the staff member.
+- [x] Each persona has a real quote, a scenario, a top-tasks table with requirement IDs, and at least three *"Because …, my interface must …"* statements.
+- [x] No photo of a real person you interviewed is used.
+- [x] Committed: `git commit -m "Add Week 3 personas (#<issue>)"`
 
 ---
 
@@ -193,10 +193,10 @@ Save the files as `docs/week3/wireframes/` (PNG, JPG or PDF), for example `join-
 
 **Checkpoint 2**
 
-- [ ] Six frames: three screens, each at phone and laptop width.
-- [ ] Every frame names the persona, the device, and the requirement IDs.
-- [ ] The main flow for each persona is marked with arrows.
-- [ ] Committed in `docs/week3/wireframes/`.
+- [x] Six frames: three screens, each at phone and laptop width.
+- [x] Every frame names the persona, the device, and the requirement IDs.
+- [x] The main flow for each persona is marked with arrows.
+- [x] Committed in `docs/week3/wireframes/`.
 
 ---
 
@@ -223,9 +223,9 @@ Update your wireframes with the changes before you start Part 4.
 
 **Checkpoint 3**
 
-- [ ] `docs/week3/feedback.md` has a review of all three screens in the *Works well / Problem / Change* format.
-- [ ] Your wireframes are updated, or `feedback.md` explains why you kept them.
-- [ ] Committed.
+- [x] `docs/week3/feedback.md` has a review of all three screens in the *Works well / Problem / Change* format.
+- [x] Your wireframes are updated, or `feedback.md` explains why you kept them.
+- [x] Committed.
 
 ---
 
@@ -330,10 +330,10 @@ Make the home page (`index.html`) a short welcome for the person waiting: your a
 
 **Checkpoint 4**
 
-- [ ] Every page shows the navbar, flash area and footer from `base.html`.
-- [ ] In Chrome DevTools device mode (Ctrl+Shift+M), at 375 px wide the menu collapses into ☰ and opens when tapped.
-- [ ] The active page is highlighted in the menu.
-- [ ] Committed: `git commit -m "Add Bootstrap layout and navigation (#<issue>)"`
+- [x] Every page shows the navbar, flash area and footer from `base.html`.
+- [x] In Chrome DevTools device mode (Ctrl+Shift+M), at 375 px wide the menu collapses into ☰ and opens when tapped.
+- [x] The active page is highlighted in the menu.
+- [x] Committed: `git commit -m "Add Bootstrap layout and navigation (#<issue>)"`
 
 ---
 
@@ -434,10 +434,10 @@ What to notice:
 
 **Checkpoint 5**
 
-- [ ] Submitting an empty form shows a red alert and a message under each wrong field, and keeps the typed values.
-- [ ] A valid submission redirects to My place with a green success alert.
-- [ ] At least one field specific to your setting is in the form and validated on the server.
-- [ ] Committed.
+- [x] Submitting an empty form shows a red alert and a message under each wrong field, and keeps the typed values.
+- [x] A valid submission redirects to My place with a green success alert.
+- [x] At least one field specific to your setting is in the form and validated on the server.
+- [x] Committed.
 
 ---
 
@@ -473,10 +473,10 @@ Wrap the status and position in an element with an id, such as `<div id="live-st
 
 **Checkpoint 6**
 
-- [ ] My place shows number, service, status badge and position, and reads clearly at 375 px.
-- [ ] Visiting a ticket number that does not exist shows a 404.
-- [ ] Leave the queue works and shows a flash message.
-- [ ] Committed.
+- [x] My place shows number, service, status badge and position, and reads clearly at 375 px.
+- [x] Visiting a ticket number that does not exist shows a 404.
+- [x] Leave the queue works and shows a flash message.
+- [x] Committed.
 
 ---
 
@@ -523,11 +523,11 @@ Staff login comes in a later week. For now the dashboard is open; say so in your
 
 **Checkpoint 7**
 
-- [ ] The dashboard lists waiting and called tickets in order and filters by service.
-- [ ] Call next, Serve and No-show change the status, and the change shows on that ticket's My place page.
-- [ ] At 375 px the table scrolls sideways inside its box instead of breaking the page.
-- [ ] One ★ requirement from your setting is visible on the dashboard.
-- [ ] Committed.
+- [x] The dashboard lists waiting and called tickets in order and filters by service.
+- [x] Call next, Serve and No-show change the status, and the change shows on that ticket's My place page.
+- [x] At 375 px the table scrolls sideways inside its box instead of breaking the page.
+- [x] One ★ requirement from your setting is visible on the dashboard.
+- [x] Committed.
 
 ---
 
@@ -588,10 +588,10 @@ Finish the two lines inside `refreshStatus` yourself. Test it with two browser w
 
 **Checkpoint 8**
 
-- [ ] Double-clicking Get a ticket creates only one ticket.
-- [ ] My place updates its status and position within 10 seconds after a staff action, with no reload.
-- [ ] Nothing in the browser console is red.
-- [ ] Committed.
+- [x] Double-clicking Get a ticket creates only one ticket.
+- [x] My place updates its status and position within 10 seconds after a staff action, with no reload.
+- [x] Nothing in the browser console is red.
+- [x] Committed.
 
 ---
 
@@ -624,9 +624,9 @@ Can you see where the focus is at every step? Can you reach and use every contro
 
 **Checkpoint 9**
 
-- [ ] `docs/week3/accessibility.md` has a Lighthouse score and screenshot for each screen, the keyboard test notes, and the completed checklist.
-- [ ] Each screen scores 90 or higher, or the file explains what is left and why.
-- [ ] Committed.
+- [x] `docs/week3/accessibility.md` has a Lighthouse score and screenshot for each screen, the keyboard test notes, and the completed checklist.
+- [x] Each screen scores 90 or higher, or the file explains what is left and why.
+- [x] Committed.
 
 ---
 
@@ -701,9 +701,9 @@ Commit it: `git commit -m "Add Week 3 report (#<issue>)"`. Then open your branch
 
 **Checkpoint 10 (submission)**
 
-- [ ] Usability test notes and the improvement are in `docs/week3/usability-test.md`.
-- [ ] `docs/week3/report.md` is in your repository and displays correctly on GitHub.
-- [ ] Your pull request is **merged** into `main` and tagged `week3`.
+- [x] Usability test notes and the improvement are in `docs/week3/usability-test.md`.
+- [x] `docs/week3/report.md` is in your repository and displays correctly on GitHub.
+- [x] Your pull request is **merged** into `main` and tagged `week3`.
 - [ ] The link to your report at the `week3` tag is submitted to the **Week 3 assignment on MOLE** before the due date.
 
 ---
@@ -767,13 +767,13 @@ Late work follows the late policy in the course syllabus.
 
 ## Checklist before you submit
 
-- [ ] My app shows my own system's name, services and fields, not ClinicQ's.
-- [ ] `docs/week3/personas.md` has my two personas, each with a real quote, scenario, top tasks and design rules.
-- [ ] Six wireframes are in `docs/week3/wireframes/`, and `feedback.md` has my self-review of all three screens.
-- [ ] Join, My place and Staff dashboard all work, on a phone width and a laptop width.
-- [ ] The join form validates every field on the server and keeps the user's input on error.
-- [ ] Staff actions use POST forms, and My place updates by itself within 10 seconds.
-- [ ] `accessibility.md` has Lighthouse scores, keyboard notes and the checklist.
-- [ ] `usability-test.md` has a real user's results and one improvement with before and after.
-- [ ] My pull request is merged into `main` and tagged `week3`.
-- [ ] `docs/week3/report.md` is in my repository with my PR link at the top, and I submitted its `week3` link on MOLE.
+- [x] My app shows my own system's name, services and fields, not ClinicQ's.
+- [x] `docs/week3/personas.md` has my two personas, each with a real quote, scenario, top tasks and design rules.
+- [x] Six wireframes are in `docs/week3/wireframes/`, and `feedback.md` has my self-review of all three screens.
+- [x] Join, My place and Staff dashboard all work, on a phone width and a laptop width.
+- [x] The join form validates every field on the server and keeps the user's input on error.
+- [x] Staff actions use POST forms, and My place updates by itself within 10 seconds.
+- [x] `accessibility.md` has Lighthouse scores, keyboard notes and the checklist.
+- [x] `usability-test.md` has a real user's results and one improvement with before and after.
+- [x] My pull request is merged into `main` and tagged `week3`.
+- [x] `docs/week3/report.md` is in my repository with my PR link at the top, and I submitted its `week3` link on MOLE.
