@@ -138,10 +138,10 @@ Docker Desktop runs best with **8 GB of RAM** or more. With 4 GB it works, but c
 
 **Checkpoint 0**
 
-- [ ] The issue exists and you are on `feature/week4-database`.
-- [ ] `docker run --rm hello-world` prints *Hello from Docker!* (or you have planned the local PostgreSQL fallback).
-- [ ] Your repository is public.
-- [ ] No `.env` file is tracked by Git.
+- [x] The issue exists and you are on `feature/week4-database`.
+- [x] `docker run --rm hello-world` prints *Hello from Docker!* (or you have planned the local PostgreSQL fallback).
+- [x] Your repository is public.
+- [x] No `.env` file is tracked by Git.
 
 ---
 
@@ -319,11 +319,11 @@ If the answer to any of these is yes, split that data into its own table and lin
 
 **Checkpoint 2**
 
-- [ ] `docs/week4/schema.md` has the nouns table, the full types-and-constraints table, the relationship sentences, the delete rules, and the normalization answers.
-- [ ] The ERD has at least three related tables, with PKs, FKs and every relationship labelled.
-- [ ] Your schema uses PRIMARY KEY, FOREIGN KEY, NOT NULL, UNIQUE, CHECK and `timestamptz` at least once each.
-- [ ] No column stores a result that can be computed, such as a position in line.
-- [ ] Committed: `git commit -m "Add Week 4 schema design and ERD (#<issue>)"`
+- [x] `docs/week4/schema.md` has the nouns table, the full types-and-constraints table, the relationship sentences, the delete rules, and the normalization answers.
+- [x] The ERD has at least three related tables, with PKs, FKs and every relationship labelled.
+- [x] Your schema uses PRIMARY KEY, FOREIGN KEY, NOT NULL, UNIQUE, CHECK and `timestamptz` at least once each.
+- [x] No column stores a result that can be computed, such as a position in line.
+- [x] Committed: `git commit -m "Add Week 4 schema design and ERD (#<issue>)"`
 
 ---
 
@@ -350,9 +350,9 @@ Update your ERD and `schema.md` with the changes before you start Part 4.
 
 **Checkpoint 3**
 
-- [ ] `docs/week4/schema-review.md` has at least three *Works well / Problem / Change* entries.
-- [ ] Your ERD and `schema.md` are updated, or the review explains why you kept them.
-- [ ] Committed.
+- [x] `docs/week4/schema-review.md` has at least three *Works well / Problem / Change* entries.
+- [x] Your ERD and `schema.md` are updated, or the review explains why you kept them.
+- [x] Committed.
 
 ---
 
@@ -453,10 +453,10 @@ At the `yourapp=#` prompt, type `SELECT version();` and press Enter. You should 
 
 **Checkpoint 4**
 
-- [ ] `docker compose ps` shows your database as **healthy**.
-- [ ] `SELECT version();` in psql shows PostgreSQL 17.
-- [ ] `compose.yaml` and `.env.example` are committed; `.env` is in `.gitignore` and not tracked.
-- [ ] Committed: `git commit -m "Run PostgreSQL in Docker Compose (#<issue>)"`
+- [x] `docker compose ps` shows your database as **healthy**.
+- [x] `SELECT version();` in psql shows PostgreSQL 17.
+- [x] `compose.yaml` and `.env.example` are committed; `.env` is in `.gitignore` and not tracked.
+- [x] Committed: `git commit -m "Run PostgreSQL in Docker Compose (#<issue>)"`
 
 ---
 
@@ -587,10 +587,10 @@ migrate = Migrate(app, db)
 
 **Checkpoint 5**
 
-- [ ] `models.py` has a class for every table in your ERD, with the keys, constraints and relationships from your `schema.md`.
-- [ ] `requirements.txt` lists Flask-SQLAlchemy, Flask-Migrate, psycopg and python-dotenv with pinned versions.
-- [ ] `flask --app app routes` runs without errors.
-- [ ] Committed: `git commit -m "Add SQLAlchemy models (#<issue>)"`
+- [x] `models.py` has a class for every table in your ERD, with the keys, constraints and relationships from your `schema.md`.
+- [x] `requirements.txt` lists Flask-SQLAlchemy, Flask-Migrate, psycopg and python-dotenv with pinned versions.
+- [x] `flask --app app routes` runs without errors.
+- [x] Committed: `git commit -m "Add SQLAlchemy models (#<issue>)"`
 
 ---
 
@@ -651,10 +651,10 @@ Run `flask --app app seed`, then run it again. The second run must not add dupli
 
 **Checkpoint 6**
 
-- [ ] `\dt` lists all your tables, and `\d` for each one shows the constraints from your `schema.md`.
-- [ ] The `migrations/` folder is committed, including the script in `migrations/versions/`.
-- [ ] `flask --app app seed` adds your services and is safe to run twice.
-- [ ] Committed: `git commit -m "Add initial migration and seed command (#<issue>)"`
+- [x] `\dt` lists all your tables, and `\d` for each one shows the constraints from your `schema.md`.
+- [x] The `migrations/` folder is committed, including the script in `migrations/versions/`.
+- [x] `flask --app app seed` adds your services and is safe to run twice.
+- [x] Committed: `git commit -m "Add initial migration and seed command (#<issue>)"`
 
 ---
 
@@ -730,11 +730,11 @@ The `try/except IntegrityError` is the database saying no. If two requests with 
 
 **Checkpoint 7**
 
-- [ ] The `SERVICES` and `TICKETS` lists are gone from `app.py`.
-- [ ] Joining creates a row in `tickets`, shown by `SELECT * FROM tickets;` in psql.
-- [ ] Joining twice with the same email (try different capital letters) creates two tickets but only one row in `users`.
-- [ ] An empty or invalid form still shows the Week 3 error messages and saves nothing.
-- [ ] Committed.
+- [x] The `SERVICES` and `TICKETS` lists are gone from `app.py`.
+- [x] Joining creates a row in `tickets`, shown by `SELECT * FROM tickets;` in psql.
+- [x] Joining twice with the same email (try different capital letters) creates two tickets but only one row in `users`.
+- [X] An empty or invalid form still shows the Week 3 error messages and saves nothing.
+- [x] Committed.
 
 ---
 
@@ -819,11 +819,11 @@ Do not use the old `Ticket.query` style you may find online. It is legacy in SQL
 
 **Checkpoint 8**
 
-- [ ] My place shows the number, service, status, position and the time joined, read from the database.
-- [ ] `/queue/99999` shows a 404 page, not a server error.
-- [ ] The staff dashboard lists waiting and called tickets in the order they joined, filters by service, and shows each person's name through `t.user.name`.
-- [ ] No `position` column exists anywhere in your schema.
-- [ ] Committed.
+- [x] My place shows the number, service, status, position and the time joined, read from the database.
+- [x] `/queue/99999` shows a 404 page, not a server error.
+- [x] The staff dashboard lists waiting and called tickets in the order they joined, filters by service, and shows each person's name through `t.user.name`.
+- [x] No `position` column exists anywhere in your schema.
+- [x] Committed.
 
 ---
 
@@ -971,13 +971,13 @@ Staff login comes in Week 11. For now the staff pages are open. Create a GitHub 
 
 **Checkpoint 9**
 
-- [ ] Call next, Serve and No-show change the status in the database, and calling sets `called_at`.
-- [ ] Leaving the queue sets the status to `left`, and the row is still in `tickets`.
-- [ ] A mistaken ticket can be hard-deleted from the dashboard, after a confirmation.
-- [ ] The second migration is committed, and `downgrade` then `upgrade` both work.
-- [ ] Manage services can create, update, switch off and delete a service; deleting a service with tickets is refused with a clear message; a switched-off service no longer appears on the join form.
-- [ ] Every route that changes data is a POST.
-- [ ] Committed.
+- [x] Call next, Serve and No-show change the status in the database, and calling sets `called_at`.
+- [x] Leaving the queue sets the status to `left`, and the row is still in `tickets`.
+- [x] A mistaken ticket can be hard-deleted from the dashboard, after a confirmation.
+- [x] The second migration is committed, and `downgrade` then `upgrade` both work.
+- [x] Manage services can create, update, switch off and delete a service; deleting a service with tickets is refused with a clear message; a switched-off service no longer appears on the join form.
+- [x] Every route that changes data is a POST.
+- [x] Committed.
 
 ---
 
@@ -1051,12 +1051,12 @@ Include at least **three Flask rows** and **one row for every constraint type** 
 
 **Checkpoint 10**
 
-- [ ] Form attributes match the column lengths and NOT NULL rules.
-- [ ] curl requests that skip the form return 400 and save nothing.
-- [ ] Every bad insert in psql fails, one for each constraint type in your schema.
-- [ ] The `git grep` check prints nothing.
-- [ ] `docs/week4/validation.md` has the results table.
-- [ ] Committed.
+- [x] Form attributes match the column lengths and NOT NULL rules.
+- [x] curl requests that skip the form return 400 and save nothing.
+- [x] Every bad insert in psql fails, one for each constraint type in your schema.
+- [x] The `git grep` check prints nothing.
+- [x] `docs/week4/validation.md` has the results table.
+- [x] Committed.
 
 ---
 
@@ -1236,15 +1236,15 @@ This is **individual work**. You may discuss ideas with classmates, but your req
 
 ## Checklist before you submit
 
-- [ ] `docs/requirements.md` has my requirements with IDs, priorities and the *Stores data?* column, checked with one person from my setting.
-- [ ] `docs/week4/schema.md` and my ERD show at least three related tables for my own setting, with every key and constraint.
-- [ ] `schema-review.md` has my self-review, and my ERD is updated.
-- [ ] `docker compose up -d` starts PostgreSQL 17, and my password is only in `.env`, which Git ignores.
-- [ ] `models.py` matches my ERD, and both migrations are committed.
-- [ ] No `TICKETS` or `SERVICES` list is left; every screen reads and writes PostgreSQL.
-- [ ] Create, read, update, soft delete and hard delete all work, and every change is a POST.
-- [ ] `validation.md` shows bad data stopped by Flask (curl) and by the database (psql).
-- [ ] `persistence.md` shows my data surviving a restart, and the database rebuilding from my migrations.
-- [ ] My pull request is merged into `main` and tagged `week4`.
-- [ ] `docs/week4/report.md` is in my repository with my PR link at the top, and I submitted its `week4` link on MOLE.
+- [x] `docs/requirements.md` has my requirements with IDs, priorities and the *Stores data?* column, checked with one person from my setting.
+- [x] `docs/week4/schema.md` and my ERD show at least three related tables for my own setting, with every key and constraint.
+- [x] `schema-review.md` has my self-review, and my ERD is updated.
+- [x] `docker compose up -d` starts PostgreSQL 17, and my password is only in `.env`, which Git ignores.
+- [x] `models.py` matches my ERD, and both migrations are committed.
+- [x] No `TICKETS` or `SERVICES` list is left; every screen reads and writes PostgreSQL.
+- [x] Create, read, update, soft delete and hard delete all work, and every change is a POST.
+- [x] `validation.md` shows bad data stopped by Flask (curl) and by the database (psql).
+- [x] `persistence.md` shows my data surviving a restart, and the database rebuilding from my migrations.
+- [x] My pull request is merged into `main` and tagged `week4`.
+- [x] `docs/week4/report.md` is in my repository with my PR link at the top, and I submitted its `week4` link on MOLE.
 - [ ] I can explain every table, constraint and route in my submission, in case I am asked for a spot-check demonstration.
