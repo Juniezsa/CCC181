@@ -90,9 +90,9 @@ Postman asks you to sign in. A free account is enough. If you would rather not m
 
 **Checkpoint 0**
 
-- [ ] The issue exists and you are on `feature/week6-api`.
-- [ ] `docker compose ps` shows your database as healthy, and your app still runs.
-- [ ] Postman (or an alternative) is installed.
+- [x] The issue exists and you are on `feature/week6-api`.
+- [x] `docker compose ps` shows your database as healthy, and your app still runs.
+- [x] Postman (or an alternative) is installed.
 
 ---
 
@@ -134,10 +134,10 @@ Update your issue with the requirement IDs, and in `docs/requirements.md` mark t
 
 **Checkpoint 1**
 
-- [ ] `docs/week6/plan.md` has the questions table (including one report for your staff persona) and the endpoint table.
-- [ ] Every row is linked to a requirement ID.
-- [ ] Your endpoint table includes your setting's own resource.
-- [ ] Committed: `git commit -m "Plan Week 6 queries and API (#<issue>)"`
+- [x] `docs/week6/plan.md` has the questions table (including one report for your staff persona) and the endpoint table.
+- [x] Every row is linked to a requirement ID.
+- [x] Your endpoint table includes your setting's own resource.
+- [x] Committed: `git commit -m "Plan Week 6 queries and API (#<issue>)"`
 
 ---
 
@@ -208,10 +208,10 @@ Reload the dashboard and count the `SELECT` statements again: there should be on
 
 **Checkpoint 2**
 
-- [ ] `queries.py` has the join query, with named parameters and no f-strings.
-- [ ] The dashboard shows the same rows as before, using one query for the queue.
-- [ ] In `docs/week6/queries.md`, you recorded the number of `SELECT` statements before and after, and the row-count check.
-- [ ] Committed.
+- [x] `queries.py` has the join query, with named parameters and no f-strings.
+- [x] The dashboard shows the same rows as before, using one query for the queue.
+- [x] In `docs/week6/queries.md`, you recorded the number of `SELECT` statements before and after, and the row-count check.
+- [x] Committed.
 
 ---
 
@@ -271,10 +271,10 @@ In `ticket.html`, show *"You are number {{ position }} of {{ in_line }} in line"
 
 **Checkpoint 3**
 
-- [ ] My place shows the position and the number in line, from the window function.
-- [ ] Positions are counted per service, and served or left tickets are not counted.
-- [ ] The auto-refresh still works with the new JSON fields.
-- [ ] Committed.
+- [x] My place shows the position and the number in line, from the window function.
+- [x] Positions are counted per service, and served or left tickets are not counted.
+- [x] The auto-refresh still works with the new JSON fields.
+- [x] Committed.
 
 ---
 
@@ -383,11 +383,11 @@ A query that returns plausible numbers is not necessarily correct. Use a tiny da
 
 **Checkpoint 4**
 
-- [ ] The Reports page shows the daily summary and today by service, and lists services with zero tickets.
-- [ ] The dashboard flags tickets waiting longer than average.
-- [ ] Your staff persona's own report is on the Reports page.
-- [ ] `docs/week6/queries.md` has the SQL of each query and the expected-versus-actual table, and every row matches.
-- [ ] Committed.
+- [x] The Reports page shows the daily summary and today by service, and lists services with zero tickets.
+- [x] The dashboard flags tickets waiting longer than average.
+- [x] Your staff persona's own report is on the Reports page.
+- [x] `docs/week6/queries.md` has the SQL of each query and the expected-versus-actual table, and every row matches.
+- [x] Committed.
 
 ---
 
@@ -457,10 +457,10 @@ Keep transactions **short**: locks are held until `commit()`, so never wait for 
 
 **Checkpoint 5**
 
-- [ ] Call next uses `with_for_update(skip_locked=True)` and calls the oldest waiting ticket for the chosen service.
-- [ ] `docs/week6/concurrency.md` shows the two-terminal test: what happened with `FOR UPDATE`, and what happened with `SKIP LOCKED`, with screenshots or copied output.
-- [ ] `concurrency.md` describes the race in your own setting and how your app prevents it.
-- [ ] Committed.
+- [x] Call next uses `with_for_update(skip_locked=True)` and calls the oldest waiting ticket for the chosen service.
+- [x] `docs/week6/concurrency.md` shows the two-terminal test: what happened with `FOR UPDATE`, and what happened with `SKIP LOCKED`, with screenshots or copied output.
+- [x] `concurrency.md` describes the race in your own setting and how your app prevents it.
+- [x] Committed.
 
 ---
 
@@ -558,10 +558,10 @@ flask --app app seed
 
 **Checkpoint 6**
 
-- [ ] `docs/week6/performance.md` has the full `EXPLAIN ANALYZE` output before and after, and your comparison.
-- [ ] The after plan uses your index.
-- [ ] The indexes are in a committed migration, and the rebuild from scratch works.
-- [ ] Committed.
+- [x] `docs/week6/performance.md` has the full `EXPLAIN ANALYZE` output before and after, and your comparison.
+- [x] The after plan uses your index.
+- [x] The indexes are in a committed migration, and the rebuild from scratch works.
+- [x] Committed.
 
 ---
 
@@ -693,10 +693,10 @@ Try them in your browser: `http://127.0.0.1:5000/api/v1/services`, `/api/v1/tick
 
 **Checkpoint 7**
 
-- [ ] The three read endpoints return JSON, with the list filtered, limited and in a stable order.
-- [ ] A missing ticket, a wrong URL under `/api/v1`, and a wrong method all return JSON errors in the same shape.
-- [ ] Your HTML pages still show Flask's normal error pages.
-- [ ] Committed.
+- [x] The three read endpoints return JSON, with the list filtered, limited and in a stable order.
+- [x] A missing ticket, a wrong URL under `/api/v1`, and a wrong method all return JSON errors in the same shape.
+- [x] Your HTML pages still show Flask's normal error pages.
+- [x] Committed.
 
 ---
 
@@ -803,12 +803,12 @@ def api_call_next(service_id):
 
 **Checkpoint 8**
 
-- [ ] `POST /api/v1/tickets` returns 201 with a `Location` header, 422 with field errors for bad values, and 400 for a body that is not JSON.
-- [ ] `PATCH` follows your allowed status changes and returns 409 for a change that is not allowed.
-- [ ] `DELETE` returns 204, then 404 if you try again.
-- [ ] Call next through the API uses the same locking query as the web page.
-- [ ] Your setting's own resource has a list endpoint and at least one endpoint that changes data.
-- [ ] Committed.
+- [x] `POST /api/v1/tickets` returns 201 with a `Location` header, 422 with field errors for bad values, and 400 for a body that is not JSON.
+- [x] `PATCH` follows your allowed status changes and returns 409 for a change that is not allowed.
+- [x] `DELETE` returns 204, then 404 if you try again.
+- [x] Call next through the API uses the same locking query as the web page.
+- [x] Your setting's own resource has a list endpoint and at least one endpoint that changes data.
+- [x] Committed.
 
 ---
 
@@ -886,9 +886,9 @@ If you use Bruno, Insomnia or Thunder Client, do the same steps with its own tes
 
 **Checkpoint 9**
 
-- [ ] `docs/api.md` documents every endpoint with a success and an error example, and `README.md` links to it.
-- [ ] The exported Postman collection is committed, has a success and a failure request for every endpoint, and every test passes in the Collection Runner.
-- [ ] Committed.
+- [x] `docs/api.md` documents every endpoint with a success and an error example, and `README.md` links to it.
+- [x] The exported Postman collection is committed, has a success and a failure request for every endpoint, and every test passes in the Collection Runner.
+- [x] Committed.
 
 ---
 
@@ -969,12 +969,12 @@ Commit it: `git commit -m "Add Week 6 report (#<issue>)"`. Then open your branch
 
 **Checkpoint 10 (submission)**
 
-- [ ] `docs/week6/demo-plan.md` has your 7-minute plan for the web and API part, your failure plan and practised answers.
-- [ ] `docs/week6/report.md` is in your repository and displays correctly on GitHub.
-- [ ] The requirements you built are marked *Built (Week 6)* in `docs/requirements.md`.
-- [ ] Your pull request is **merged** into `main` and tagged `week6`.
-- [ ] Your repository is public, and the report link opens in a private browser window.
-- [ ] The link to your report at the `week6` tag is submitted to the **Week 6 assignment on MOLE** before the due date.
+- [x] `docs/week6/demo-plan.md` has your 7-minute plan for the web and API part, your failure plan and practised answers.
+- [x] `docs/week6/report.md` is in your repository and displays correctly on GitHub.
+- [x] The requirements you built are marked *Built (Week 6)* in `docs/requirements.md`.
+- [x] Your pull request is **merged** into `main` and tagged `week6`.
+- [x] Your repository is public, and the report link opens in a private browser window.
+- [x] The link to your report at the `week6` tag is submitted to the **Week 6 assignment on MOLE** before the due date.
 
 ---
 
@@ -1068,15 +1068,15 @@ This is **individual work**. You may discuss ideas with classmates, but your que
 
 ## Checklist before you submit
 
-- [ ] `docs/week6/plan.md` has my questions and endpoint tables, linked to requirement IDs.
-- [ ] The staff dashboard uses one join query, and My place shows the position from a window function.
-- [ ] The Reports page has the daily summary, today by service, and my staff persona's report, checked by hand.
-- [ ] Call next uses `FOR UPDATE SKIP LOCKED`, and `concurrency.md` shows the test.
-- [ ] `performance.md` shows my index being used, before and after.
-- [ ] My API has list, read, create, change, delete and call-next endpoints, plus my setting's own resource.
-- [ ] Every API error is JSON in one format, with the right status code.
-- [ ] `docs/api.md` documents every endpoint with examples.
-- [ ] My Postman collection is exported and committed, and every test passes.
-- [ ] `demo-plan.md` has my 7-minute plan, and I have rehearsed it.
-- [ ] My pull request is merged into `main` and tagged `week6`.
-- [ ] `docs/week6/report.md` is in my repository with my PR link at the top, and I submitted its `week6` link on MOLE.
+- [x] `docs/week6/plan.md` has my questions and endpoint tables, linked to requirement IDs.
+- [x] The staff dashboard uses one join query, and My place shows the position from a window function.
+- [x] The Reports page has the daily summary, today by service, and my staff persona's report, checked by hand.
+- [x] Call next uses `FOR UPDATE SKIP LOCKED`, and `concurrency.md` shows the test.
+- [x] `performance.md` shows my index being used, before and after.
+- [x] My API has list, read, create, change, delete and call-next endpoints, plus my setting's own resource.
+- [x] Every API error is JSON in one format, with the right status code.
+- [x] `docs/api.md` documents every endpoint with examples.
+- [x] My Postman collection is exported and committed, and every test passes.
+- [x] `demo-plan.md` has my 7-minute plan, and I have rehearsed it.
+- [x] My pull request is merged into `main` and tagged `week6`.
+- [x] `docs/week6/report.md` is in my repository with my PR link at the top, and I submitted its `week6` link on MOLE.
